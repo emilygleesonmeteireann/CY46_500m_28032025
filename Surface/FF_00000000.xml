@@ -1,0 +1,584 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="style.xsl"?>
+<STAT>
+<TAG>ALL</TAG>
+<VAR>U10m</VAR>
+<UNIT>m/s</UNIT>
+<PERIOD>20250328-20250329</PERIOD>
+ <STATION>
+ <MEAN_OBS>   5.10416698     </MEAN_OBS>
+ <STDV_OBS>   2.29939389     </STDV_OBS>
+ <EXP>
+ <ID>        3901 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   5.26952457     </MEAN>
+ <STDV>   5.40939178E-30 </STDV>
+ <BIAS>   1.57999325     </BIAS>
+ <RMSE>  0.728936195     </RMSE>
+ <CORR>   7356.41162     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3901 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   7.31197539E-42 </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.74416244     </BIAS>
+ <RMSE>  0.670265794     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   4.85000038     </MEAN_OBS>
+ <STDV_OBS>   2.21556902     </STDV_OBS>
+ <EXP>
+ <ID>        3904 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   5.01150799     </MEAN>
+ <STDV>   7349.10107     </STDV>
+ <BIAS>   1.81060171     </BIAS>
+ <RMSE>  0.702695489     </RMSE>
+ <CORR>   1.98518028E-13 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3904 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.53857172     </BIAS>
+ <RMSE>  0.733285010     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   9.09166718     </MEAN_OBS>
+ <STDV_OBS>   2.25418782     </STDV_OBS>
+ <EXP>
+ <ID>        3907 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   7.10596657     </MEAN>
+ <STDV>   7356.08350     </STDV>
+ <BIAS>   1.74973202     </BIAS>
+ <RMSE>  0.589319885     </RMSE>
+ <CORR>   7349.08545     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3907 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.78487992     </BIAS>
+ <RMSE>  0.606959701     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   6.00000000     </MEAN_OBS>
+ <STDV_OBS>   2.21805692     </STDV_OBS>
+ <EXP>
+ <ID>        3911 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   5.94020844     </MEAN>
+ <STDV>   5.40959641E-30 </STDV>
+ <BIAS>   2.32026148     </BIAS>
+ <RMSE>  0.480345041     </RMSE>
+ <CORR>   7356.41162     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3911 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   2.64852619     </BIAS>
+ <RMSE>  0.258866489     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   4.69583321     </MEAN_OBS>
+ <STDV_OBS>   1.95616162     </STDV_OBS>
+ <EXP>
+ <ID>        3915 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   4.94400835     </MEAN>
+ <STDV>   7349.06982     </STDV>
+ <BIAS>   1.08302772     </BIAS>
+ <RMSE>  0.790041745     </RMSE>
+ <CORR>   1.98518028E-13 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3915 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.57281423     </BIAS>
+ <RMSE>  0.632268369     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   8.20000076     </MEAN_OBS>
+ <STDV_OBS>   1.73580754     </STDV_OBS>
+ <EXP>
+ <ID>        3916 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   8.07901764     </MEAN>
+ <STDV>   7356.06006     </STDV>
+ <BIAS>   1.29954076     </BIAS>
+ <RMSE>  0.574975729     </RMSE>
+ <CORR>   7203.39648     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3916 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.34557045     </BIAS>
+ <RMSE>  0.624127507     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   6.21250057     </MEAN_OBS>
+ <STDV_OBS>   1.16678393     </STDV_OBS>
+ <EXP>
+ <ID>        3917 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   5.51243782     </MEAN>
+ <STDV>   5.40958438E-30 </STDV>
+ <BIAS>   1.06994784     </BIAS>
+ <RMSE>  0.706084430     </RMSE>
+ <CORR>   7356.41357     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3917 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.29216969     </BIAS>
+ <RMSE>  0.483713210     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   5.50000000     </MEAN_OBS>
+ <STDV_OBS>   1.84420097     </STDV_OBS>
+ <EXP>
+ <ID>        3923 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   7.58257198     </MEAN>
+ <STDV>   5.46249065E-30 </STDV>
+ <BIAS>   1.12960184     </BIAS>
+ <RMSE>  0.709889233     </RMSE>
+ <CORR>   1.94682527E-13 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3923 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.09584939     </BIAS>
+ <RMSE>  0.794722140     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   6.54166698     </MEAN_OBS>
+ <STDV_OBS>   2.46292996     </STDV_OBS>
+ <EXP>
+ <ID>        3953 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   7.11586571     </MEAN>
+ <STDV>   7349.09912     </STDV>
+ <BIAS>   1.00579250     </BIAS>
+ <RMSE>  0.914222777     </RMSE>
+ <CORR>   7203.39697     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3953 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.26684201     </BIAS>
+ <RMSE>  0.865297139     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   5.95833349     </MEAN_OBS>
+ <STDV_OBS>   1.73327804     </STDV_OBS>
+ <EXP>
+ <ID>        3955 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   5.87206602     </MEAN>
+ <STDV>   7267.40918     </STDV>
+ <BIAS>   1.35636377     </BIAS>
+ <RMSE>  0.812366128     </RMSE>
+ <CORR>   7349.06787     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3955 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   7.31197539E-42 </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.60682499     </BIAS>
+ <RMSE>  0.720845044     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   4.91666698     </MEAN_OBS>
+ <STDV_OBS>   1.65565920     </STDV_OBS>
+ <EXP>
+ <ID>        3956 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   5.43544960     </MEAN>
+ <STDV>   7349.49951     </STDV>
+ <BIAS>   1.63558471     </BIAS>
+ <RMSE>  0.576821208     </RMSE>
+ <CORR>   1.94682527E-13 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3956 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.35540354     </BIAS>
+ <RMSE>  0.712240517     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   5.12500000     </MEAN_OBS>
+ <STDV_OBS>   2.01863909     </STDV_OBS>
+ <EXP>
+ <ID>        3961 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   4.62620878     </MEAN>
+ <STDV>   7356.41357     </STDV>
+ <BIAS>   1.73801482     </BIAS>
+ <RMSE>  0.623040438     </RMSE>
+ <CORR>   7349.48389     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3961 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.70133901     </BIAS>
+ <RMSE>  0.666140437     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   6.83333349     </MEAN_OBS>
+ <STDV_OBS>   2.27720356     </STDV_OBS>
+ <EXP>
+ <ID>        3962 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   6.60099983     </MEAN>
+ <STDV>   7267.44824     </STDV>
+ <BIAS>   1.76440454     </BIAS>
+ <RMSE>  0.687462509     </RMSE>
+ <CORR>   7203.38086     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3962 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   2.33349323     </BIAS>
+ <RMSE>  0.483399391     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   11.7083340     </MEAN_OBS>
+ <STDV_OBS>   3.09495068     </STDV_OBS>
+ <EXP>
+ <ID>        3963 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   11.7495136     </MEAN>
+ <STDV>   7349.08545     </STDV>
+ <BIAS>   1.27207625     </BIAS>
+ <RMSE>  0.897915363     </RMSE>
+ <CORR>   1.94682581E-13 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3963 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.58683729     </BIAS>
+ <RMSE>  0.856971979     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   5.45833349     </MEAN_OBS>
+ <STDV_OBS>   2.12995195     </STDV_OBS>
+ <EXP>
+ <ID>        3966 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   5.66513824     </MEAN>
+ <STDV>   7203.38086     </STDV>
+ <BIAS>   1.41340888     </BIAS>
+ <RMSE>  0.773841441     </RMSE>
+ <CORR>   7356.08545     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3966 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   7.31197539E-42 </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   2.02095771     </BIAS>
+ <RMSE>  0.551512599     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   7.75000000     </MEAN_OBS>
+ <STDV_OBS>   1.43976760     </STDV_OBS>
+ <EXP>
+ <ID>        3967 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   7.05724525     </MEAN>
+ <STDV>   7356.41357     </STDV>
+ <BIAS>   1.14500988     </BIAS>
+ <RMSE>  0.855998576     </RMSE>
+ <CORR>   7203.38086     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3967 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.17388892     </BIAS>
+ <RMSE>  0.831428289     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   7.08333349     </MEAN_OBS>
+ <STDV_OBS>   1.50322104     </STDV_OBS>
+ <EXP>
+ <ID>        3969 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   6.85922575     </MEAN>
+ <STDV>   7349.48389     </STDV>
+ <BIAS>   1.81174886     </BIAS>
+ <RMSE>  0.641793728     </RMSE>
+ <CORR>   7356.41357     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3969 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.94042587     </BIAS>
+ <RMSE>  0.572175205     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   4.91666698     </MEAN_OBS>
+ <STDV_OBS>   2.05559373     </STDV_OBS>
+ <EXP>
+ <ID>        3970 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   5.78676176     </MEAN>
+ <STDV>   5.46249065E-30 </STDV>
+ <BIAS>   1.60534739     </BIAS>
+ <RMSE>  0.700197101     </RMSE>
+ <CORR>   7349.48389     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3970 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.98667383     </BIAS>
+ <RMSE>  0.519255340     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   3.75000000     </MEAN_OBS>
+ <STDV_OBS>   1.87198484     </STDV_OBS>
+ <EXP>
+ <ID>        3971 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   6.34371567     </MEAN>
+ <STDV>   7349.09912     </STDV>
+ <BIAS>   1.05957842     </BIAS>
+ <RMSE>  0.821761370     </RMSE>
+ <CORR>   5.46249065E-30 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3971 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.01748610     </BIAS>
+ <RMSE>  0.833911598     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   6.45833349     </MEAN_OBS>
+ <STDV_OBS>   2.37846875     </STDV_OBS>
+ <EXP>
+ <ID>        3973 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   6.35226727     </MEAN>
+ <STDV>   7349.08545     </STDV>
+ <BIAS>   1.95398700     </BIAS>
+ <RMSE>  0.649612069     </RMSE>
+ <CORR>   7349.09912     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3973 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.96497536     </BIAS>
+ <RMSE>  0.649154246     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   7.66666698     </MEAN_OBS>
+ <STDV_OBS>   2.72618008     </STDV_OBS>
+ <EXP>
+ <ID>        3976 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   9.40591621     </MEAN>
+ <STDV>   7274.42480     </STDV>
+ <BIAS>   1.17820823     </BIAS>
+ <RMSE>  0.884823918     </RMSE>
+ <CORR>   7349.08545     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3976 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.38839090     </BIAS>
+ <RMSE>  0.854168236     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   9.95833397     </MEAN_OBS>
+ <STDV_OBS>   2.26690292     </STDV_OBS>
+ <EXP>
+ <ID>        3978 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   9.74363041     </MEAN>
+ <STDV>   7356.41162     </STDV>
+ <BIAS>   2.66909051     </BIAS>
+ <RMSE>  0.513822258     </RMSE>
+ <CORR>   7274.42480     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3978 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   2.29514170     </BIAS>
+ <RMSE>  0.631983221     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   3.08333349     </MEAN_OBS>
+ <STDV_OBS>   1.55742490     </STDV_OBS>
+ <EXP>
+ <ID>        3979 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   6.02472973     </MEAN>
+ <STDV>   7349.48389     </STDV>
+ <BIAS>   1.65426922     </BIAS>
+ <RMSE>  0.371006340     </RMSE>
+ <CORR>   7356.41162     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3979 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.42772174     </BIAS>
+ <RMSE>  0.381892562     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   10.7083340     </MEAN_OBS>
+ <STDV_OBS>   1.79885972     </STDV_OBS>
+ <EXP>
+ <ID>        3980 </ID>
+ <NAME>Ref</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   9.00236893     </MEAN>
+ <STDV>   1.94682581E-13 </STDV>
+ <BIAS>   1.55909216     </BIAS>
+ <RMSE>  0.574828744     </RMSE>
+ <CORR>   7349.48389     </CORR>
+ </EXP>
+ <EXP>
+ <ID>        3980 </ID>
+ <NAME>WthreshMoist</NAME>
+ <NUM>          24 </NUM>
+ <MEAN>   0.00000000     </MEAN>
+ <STDV>   0.00000000     </STDV>
+ <BIAS>   1.59762967     </BIAS>
+ <RMSE>  0.600879371     </RMSE>
+ <CORR>   0.00000000     </CORR>
+ </EXP>
+ </STATION>
+</STAT>
